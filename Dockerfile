@@ -1,5 +1,5 @@
 # Use the official Crawl4AI image which includes Chromium and Playwright
-FROM unclecode/crawl4ai:latest
+FROM unclecode/crawl4ai:0.8.9
 
 # Set working directory
 WORKDIR /app
